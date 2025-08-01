@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cat Chronicles</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Cat Chronicles</h1>
+  </header>
+
+  <section class="hero">
+    <img src="images\WhatsApp Image 2025-07-30 at 10.05.05_1c92b122.jpg" alt="Cute Cat" />
+    <h2>Whiskered Wonders & Feline Fun</h2>
+    <p>Everything a cat lover needs to know 🐾</p>
+  </section>
+
+  <main>
+    <section id="blog-container">
+      <div class="blog-card" data-index="0">
+        <img src="images\img1.jpeg" alt="Cat Health" />
+        <h2>Keeping Your Cat Healthy</h2>
+        <div class="meta">By Aathish | July 25, 2025</div>
+        <p>Essential tips to ensure your cat lives a long and happy life.</p>
+        <button onclick="showModal(0)">Read More</button>
+      </div>
+
+      <div class="blog-card" data-index="1">
+        <img src="images\img2.jpg" alt="Cat Training" />
+        <h2>Training Your Cat Like a Pro</h2>
+        <div class="meta">By Hari | July 20, 2025</div>
+        <p>Learn how to train your cat using positive reinforcement.</p>
+        <button onclick="showModal(1)">Read More</button>
+      </div>
+
+      <div class="blog-card" data-index="2">
+        <img src="images\img3.jpg" alt="Fun Cat Facts" />
+        <h2>10 Fun Facts About Cats</h2>
+        <div class="meta">By Madan | July 10, 2025</div>
+        <p>Did you know cats can make over 100 different sounds?</p>
+        <button onclick="showModal(2)">Read More</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal()">&times;</span>
+      <img id="modal-image" src="" alt="Blog Image" />
+      <h2 id="modal-title"></h2>
+      <div class="meta" id="modal-meta"></div>
+      <p id="modal-content"></p>
+      <button class="close-bottom-btn" onclick="closeModal()">Close</button>
+
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Cat Chronicles | All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
